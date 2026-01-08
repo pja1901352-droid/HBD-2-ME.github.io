@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Mi Cumple 🎂</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <h1 class="titulo">Mi Cumple 🎂</h1>
+  <p class="fecha">23 de enero • 8:00 PM</p>
+
+  <div id="contador">
+  <div class="box">
+    <span id="dias">0</span>
+    <small>Días</small>
+  </div>
+  <div class="box">
+    <span id="horas">0</span>
+    <small>Horas</small>
+  </div>
+  <div class="box">
+    <span id="minutos">0</span>
+    <small>Min</small>
+  </div>
+  <div class="box">
+    <span id="segundos">0</span>
+    <small>Seg</small>
+  </div>
+</div>
+
+
+  <p>📍 Lugar: <strong>RESTAURANTE DON JOSÉ</strong></p>
+  <p>👕 Dress code: <strong>U CHOOSE</strong></p>
+
+  <h2>Confirma tu asistencia</h2>
+
+ <input type="text" id="nombre" placeholder="Tu nombre">
+
+<select id="respuesta">
+  <option value="">Selecciona una opción</option>
+  <option value="si">Ahí te veo</option>
+  <option value="no">Lo siento bb</option>
+</select>
+
+<br><br>
+
+<button type="button" onclick="enviarWhats()">Confirmar</button>
+
+<script src="script.js"></script>
+
+</body>
+</html>
